@@ -1,5 +1,5 @@
-// Nand2Tetris Capstone - K = 46
-// Box: starts at screen row 46, 20 rows tall, 48 pixels wide (3 words).
+// Nand2Tetris Capstone - K = 56
+// Box: starts at screen row 56, 20 rows tall, 48 pixels wide (3 words).
 // While any key is pressed, draw black; otherwise clear the same rectangle.
 
 (START)
@@ -9,7 +9,7 @@
     D;JNE
 
 // No key: clear 20 rows x 3 words.
-    @17856       // SCREEN + 32*46: start at row 46
+    @17856       // SCREEN + 32*56: start at row 46
     D=A
     @ptr
     M=D
@@ -46,7 +46,7 @@
 
 (DRAW)
 // Draw black in the same 20 x 48 pixel rectangle.
-    @17856       // SCREEN + 32*46: start at row 46
+    @17856       // SCREEN + 32*56: start at row 56
     D=A
     @ptr
     M=D
