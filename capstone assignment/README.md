@@ -3,7 +3,7 @@
 **Course:** Nand to Tetris – I (ETCCNT301)  
 **University:** K.R. Mangalam University  
 **Project Type:** Individual Capstone Project  
-**Personal Number (K):** 46
+**Personal Number (K):** 56
 
 ## 1. Project Overview
 
