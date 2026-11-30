@@ -17,11 +17,11 @@ The project is divided into three parts:
 
 ## 2. Personal Number Calculations
 
-My personal number is K = 46.
+My personal number is K = 56.
 
 - K mod 3 = 1
 - K mod 4 = 2
-- Starting Row = 46
+- Starting Row = 56
 - Box Height = 20 rows
 - Box Width = 16 × (2 + 1) = 48 pixels
 - Screen Words Per Row = 3
@@ -70,7 +70,7 @@ Expected behaviour:
 - When the key is released, the box disappears.
 
 Box specifications:
-- Starting row: 46
+- Starting row: 56
 - Height: 20 rows
 - Width: 48 pixels
 
@@ -111,5 +111,5 @@ It combines hardware and software concepts to demonstrate how the Hack Computer 
 ---
 
 **Project:** Make the Computer Draw a Box  
-**Personal Number:** K = 46  
+**Personal Number:** K = 56  
 **Course:** Nand to Tetris – I (ETCCNT301)
