@@ -1,15 +1,7 @@
 #!/usr/bin/env python3
 """
 Hack assembler for the Nand2Tetris capstone.
-K = 46 -> extra feature: invalid instructions produce a line-numbered error.
-Usage: python assembler.py Box.asm [output.hack]
-"""
-import sys
-from pathlib import Path
-
-PREDEFINED = {
-    "SP": 0, "LCL": 1, "ARG": 2, "THIS": 3, "THAT": 4,
-    "SCREEN": 16384, "KBD": 24576,
+K = 56: 16384, "KBD": 24576,
 }
 for i in range(16):
     PREDEFINED[f"R{i}"] = i
